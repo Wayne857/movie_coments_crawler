@@ -1,0 +1,6 @@
+httpx==0.27.2
+parsel==1.9.1
+python-dateutil==2.9.0.post0
+tqdm==4.66.4
+browser-cookie3==0.19.1
+selenium==4.24.0
